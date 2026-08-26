@@ -37,13 +37,13 @@ cp -r wiz-to-obsidian ~/.claude/skills/          # 全局
 不需要在为知客户端手工导出。`--wiz` 指向**账号数据目录**（即 `index.db` 所在的目录），一般在为知的安装/数据盘下：
 
 ```
-C:\data\wiz\Data\darkmi@126.com        # 结构：index.db + 若干笔记目录 + *.ziw
+C:\data\wiz\Data\user@example.com        # 结构：index.db + 若干笔记目录 + *.ziw
 ```
 
 一条命令完成全部转换：
 
 ```bash
-python scripts/wiz2obsidian.py --wiz "C:/data/wiz/Data/darkmi@126.com" --dest "98.待整理/为知笔记" --vault "D:/my-vault" --skip-remote
+python scripts/wiz2obsidian.py --wiz "C:/data/wiz/Data/user@example.com" --dest "98.待整理/为知笔记" --vault "D:/my-vault" --skip-remote
 ```
 
 工作方式：
